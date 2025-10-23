@@ -145,12 +145,7 @@ A huge thanks to these wonderful people who have contributed :
   <a href="https://github.com/NehaSadhvi1904" title="Neha Sadhvi">
     <img src="https://github.com/NehaSadhvi1904.png?size=100" alt="Neha Sadhvi" width="100" style="border-radius: 50%; margin: 5px;" />
   </a>
-  <!-- <a href="https://github.com/prorb23" title="Ranit Bhattacharjee">
-    <img src="https://github.com/prorb23.png?size=100" alt="Ranit Bhattacharjee" width="100" style="border-radius: 50%; margin: 5px;" />
-  </a>
-  <a href="https://github.com/NAB-Desgin" title="Nithin A B">
-    <img src="https://github.com/NAB-Desgin.png?size=100" alt="Nithin A B" width="100" style="border-radius: 50%; margin: 5px;" />
-  </a> -->
+  
 </div>
 ---
 
