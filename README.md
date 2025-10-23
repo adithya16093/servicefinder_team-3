@@ -145,6 +145,9 @@ A huge thanks to these wonderful people who have contributed :
   <a href="https://github.com/NehaSadhvi1904" title="Neha Sadhvi">
     <img src="https://github.com/NehaSadhvi1904.png?size=100" alt="Neha Sadhvi" width="100" style="border-radius: 50%; margin: 5px;" />
   </a>
+   <a href="https://share.google/8vTX0VqfcZ1WOAejI" title="Durvesh ali">
+    <img src="https://share.google/8vTX0VqfcZ1WOAejI.png?size=100" alt="Durvesh ali" width="100" style="border-radius: 50%; margin: 5px;" />
+  </a>
   
 </div>
 ---
