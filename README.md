@@ -136,7 +136,7 @@ Contributions are welcome! Please open issues or submit pull requests for improv
 This project is licensed under the MIT License.
 
 ## ✨ Contributors
-A huge thanks to these wonderful people who have contributed to the ServiceSphere project:
+A huge thanks to these wonderful people who have contributed :
 
 <div align="center">
   <a href="https://github.com/adithya16093" title="T Adithya Ramesh Sankar">
